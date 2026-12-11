@@ -23,4 +23,4 @@ I use GitHub to organize my academic work, programming practice, assignments, an
 Connect With Me
 
 * GitHub: https://github.com/Junaidzia-lab
-* LinkedIn: https://www.linkedin.com/in/junaid-zia-7249bb447/
+* LinkedIn: Visit My LinkedIn Profile
