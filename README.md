@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I’m Junaid 👋
 
-<!--
-**Junaidzia-lab/Junaidzia-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+* 🎓 BS Computer Science Student
+* 💻 Learning C++ Programming
+* 📚 Building my Computer Science foundation
+* 🌱 Interested in Technology and Software Development
+*  Improving my skills through practice and projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills I’m Learning
+
+* C++
+* Programming Fundamentals
+* Problem Solving
+* Git & GitHub
+* Computer Science Fundamentals
+
+My Learning Journey
+
+I use GitHub to organize my academic work, programming practice, assignments, and projects.
+
+Connect With Me
+
+* GitHub: https://github.com/Junaidzia-lab
+* LinkedIn: https://www.linkedin.com/in/junaid-zia-7249bb447/
